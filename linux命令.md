@@ -14,3 +14,10 @@ chmod -R u+x */*.sh
     export CLASSPATH=.:$JAVA_HOME/lib/dt.jar:$JAVA_HOME/lib/tools.jar
     [注]：修改文件后如果想马上生效，还要运行 #source /etc/profile
 ```
+
+* scp 目录
+
+```
+scp -r /home/ root@10.101.17.92:/home/
+
+```
