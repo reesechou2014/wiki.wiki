@@ -27,3 +27,9 @@ scp -r /home/ root@10.101.17.92:/home/
 tar -czvf flume-shekou.tar.gz apache-flume-1.7.0-bin-test # 里面还会有个文件夹
 
 ```
+
+* 查看磁盘大小
+```
+df -hl
+du -sh *    
+```
