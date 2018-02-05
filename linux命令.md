@@ -21,3 +21,9 @@ chmod -R u+x */*.sh
 scp -r /home/ root@10.101.17.92:/home/
 
 ```
+
+* 压缩命令
+```
+tar -czvf flume-shekou.tar.gz apache-flume-1.7.0-bin-test # 里面还会有个文件夹
+
+```
