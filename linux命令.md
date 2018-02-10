@@ -33,3 +33,8 @@ tar -czvf flume-shekou.tar.gz apache-flume-1.7.0-bin-test # 里面还会有个�
 df -hl
 du -sh *    
 ```
+
+* jmap查看堆内存情况,导出dump文件
+```
+jmap -F -dump:format=b,file=/tmp/es_heap.hprof  4969
+```
